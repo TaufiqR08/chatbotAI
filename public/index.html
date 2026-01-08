@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple AI Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="chat-header">
+        <h1>AI Chat Assistant</h1>
+        <p class="status" id="status">Ready</p>
+      </div>
+
+      <div class="chat-messages" id="chatMessages">
+        <div class="message bot-message">
+          <p>Halo! 👋 Saya adalah asisten AI. Ada yang bisa saya bantu?</p>
+        </div>
+      </div>
+
+      <div class="chat-input-area">
+        <form id="chatForm">
+          <input
+            type="text"
+            id="messageInput"
+            placeholder="Ketik pesan Anda di sini..."
+            autocomplete="off"
+          />
+          <button type="submit" id="sendBtn">
+            <span id="sendText">Kirim</span>
+            <span id="sendLoader" class="loader" style="display: none"></span>
+          </button>
+        </form>
+      </div>
+
+      <div class="footer">
+        <small>Powered by AI • Simple Chatbot v1.0</small>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
